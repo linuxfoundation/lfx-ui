@@ -97,8 +97,8 @@ The component comes with the standard LFX tools menu:
 
   - Crowdfunding
   - Drive
-  - Individual Dashboard
   - Insights
+  - LFX Self Serve
   - Mentorship
 
 - **Organizations**
@@ -121,7 +121,7 @@ The `product` attribute allows you to highlight a specific menu item as active, 
 | ------------------------ | ---------------------- |
 | `crowdfunding`           | Crowdfunding           |
 | `drive`                  | Drive                  |
-| `individual-dashboard`   | Individual Dashboard   |
+| `individual-dashboard`   | LFX Self Serve         |
 | `insights`               | Insights               |
 | `mentorship`             | Mentorship             |
 | `organization-dashboard` | Organization Dashboard |

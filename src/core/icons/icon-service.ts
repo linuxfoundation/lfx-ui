@@ -41,18 +41,18 @@ export const DEFAULT_MENU_DATA: MenuSection[] = [
         product: 'drive',
       },
       {
-        label: 'Individual Dashboard',
-        icon: 'fa-id-badge',
-        url: 'https://openprofile.dev',
-        target: '_blank',
-        product: 'individual-dashboard',
-      },
-      {
         label: 'Insights',
         icon: 'fa-chart-line',
         url: 'https://insights.linuxfoundation.org/',
         target: '_blank',
         product: 'insights',
+      },
+      {
+        label: 'LFX Self Serve',
+        icon: 'fa-id-badge',
+        url: 'https://app.lfx.dev/profile',
+        target: '_blank',
+        product: 'individual-dashboard',
       },
       {
         label: 'Mentorship',
